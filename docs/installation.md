@@ -6,8 +6,8 @@
 
 | Component | Requirement |
 |---|---|
-| Distribution | Fedora 42–44+ (tested on Fedora 44) |
-| Desktop | GNOME Shell 45–50 (tested on 50.6), Wayland or X11 |
+| Distribution | Fedora 42–45+ (tested on Fedora 45) |
+| Desktop | GNOME Shell 45–51 (tested on 51.1), Wayland or X11 |
 | Boot | UEFI recommended; BIOS + GRUB works through the fallback |
 | Windows | A UEFI `Windows Boot Manager` entry, or a Windows entry in `grub.cfg` |
 | Packages | Hard dependencies: `efibootmgr`, `polkit` (`pkexec`), `gnome-shell`. `gnome-extensions` is part of `gnome-shell`. |
@@ -32,7 +32,7 @@ not use it.
 Install the RPM attached to the release:
 
 ```bash
-sudo dnf install ./bootrelay-0.3.0-1.fc44.noarch.rpm
+sudo dnf install ./bootrelay-0.3.1-1.fc45.noarch.rpm
 ```
 
 The package installs the helper at `/usr/bin/bootrelay`, the polkit rule in

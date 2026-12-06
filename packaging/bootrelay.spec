@@ -1,7 +1,7 @@
 %global uuid bootrelay@rarroy2.github.io
 
 Name:           bootrelay
-Version:        0.3.0
+Version:        0.3.1
 Release:        1%{?dist}
 Summary:        GNOME Quick Settings button to reboot into another operating system
 
@@ -63,6 +63,9 @@ fi
 %{_datadir}/icons/hicolor/scalable/actions/bootrelay-symbolic.svg
 
 %changelog
+* Sun Dec 06 2026 Raúl Arroyo <199929731+rarroy2@users.noreply.github.com> - 0.3.1-1
+- Declare compatibility with GNOME Shell 51
+
 * Wed Nov 25 2026 Raúl Arroyo <199929731+rarroy2@users.noreply.github.com> - 0.3.0-1
 - Rename project from hello-depression to BootRelay
 - Install /usr/bin/bootrelay and a deprecated boot-to-windows symlink

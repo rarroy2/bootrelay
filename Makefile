@@ -3,7 +3,7 @@
 
 SHELL := /bin/bash
 EXT_UUID := bootrelay@rarroy2.github.io
-VERSION := 0.3.0
+VERSION := 0.3.1
 RPMTOP := $(CURDIR)/dist/rpmbuild
 RPMDEF := --define "_topdir $(RPMTOP)"
 

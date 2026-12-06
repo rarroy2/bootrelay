@@ -12,8 +12,8 @@ make rpm
 Outputs:
 
 ```text
-dist/rpmbuild/RPMS/noarch/bootrelay-0.3.0-1.fc44.noarch.rpm
-dist/rpmbuild/SRPMS/bootrelay-0.3.0-1.fc44.src.rpm
+dist/rpmbuild/RPMS/noarch/bootrelay-0.3.1-1.fc45.noarch.rpm
+dist/rpmbuild/SRPMS/bootrelay-0.3.1-1.fc45.src.rpm
 ```
 
 `make srpm` only builds the source RPM. `make rpmlint` runs `rpmlint` when it is
@@ -25,7 +25,7 @@ generated from the working tree, excluding `.git` and `dist`.
 ## Install the local RPM
 
 ```bash
-sudo dnf install ./dist/rpmbuild/RPMS/noarch/bootrelay-0.3.0-1.fc44.noarch.rpm
+sudo dnf install ./dist/rpmbuild/RPMS/noarch/bootrelay-0.3.1-1.fc45.noarch.rpm
 ```
 
 `dnf` installs missing hard dependencies (`efibootmgr`, `polkit`, `gnome-shell`)

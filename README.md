@@ -9,8 +9,8 @@
 <p align="center">
   <a href="https://github.com/rarroy2/bootrelay/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rarroy2/bootrelay?style=flat-square"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/rarroy2/bootrelay?style=flat-square"></a>
-  <img alt="GNOME Shell 45–50" src="https://img.shields.io/badge/GNOME%20Shell-45%E2%80%9350-4A86CF?style=flat-square">
-  <img alt="Fedora" src="https://img.shields.io/badge/Fedora-44-51A2DA?logo=fedora&logoColor=white&style=flat-square">
+  <img alt="GNOME Shell 45–51" src="https://img.shields.io/badge/GNOME%20Shell-45%E2%80%9351-4A86CF?style=flat-square">
+  <img alt="Fedora" src="https://img.shields.io/badge/Fedora-45-51A2DA?logo=fedora&logoColor=white&style=flat-square">
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@ reboots. It never changes partitions or the permanent boot order.
 ### Fedora RPM
 
 ```bash
-sudo dnf install ./bootrelay-0.3.0-1.fc44.noarch.rpm
+sudo dnf install ./bootrelay-0.3.1-1.fc45.noarch.rpm
 ```
 
 `dnf` resolves the hard dependencies (`efibootmgr`, `polkit`, `gnome-shell`).
@@ -67,7 +67,7 @@ sudo bootrelay --clear
 - No password by default via a narrow polkit rule; `sudoers` and interactive
   modes are available.
 - Fails without rebooting when detection or verification fails.
-- GNOME Shell 45–50, Wayland or X11; no partition or `BootOrder` changes.
+- GNOME Shell 45–51, Wayland or X11; no partition or `BootOrder` changes.
 
 ## Documentation
 
