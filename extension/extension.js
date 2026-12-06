@@ -37,7 +37,6 @@ export default class BootRelayExtension extends Extension {
 
         this._toggle = new QuickSettings.QuickToggle({
             title: 'Ir a Windows',
-            subtitle: 'Reiniciar en Windows',
             ...this._icon,
             // This is an action, not a switch: never stay visually "checked".
             toggleMode: false,
